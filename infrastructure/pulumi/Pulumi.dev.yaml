@@ -1,0 +1,3 @@
+config:
+  azure-native:location: eastus2
+  interview-platform:environment: dev

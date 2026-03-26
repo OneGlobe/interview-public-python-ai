@@ -1,0 +1,6 @@
+[tools]
+helm = "3.19"
+node = "24.5"
+pulumi = "3"
+python = "3.12"
+uv = "0.8.11"

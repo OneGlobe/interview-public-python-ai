@@ -1,0 +1,12 @@
+# Pulumi
+pulumi/bin/
+pulumi/node_modules/
+
+# Local files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Kubernetes secrets (if generated locally)
+k8s/secrets-generated.yaml

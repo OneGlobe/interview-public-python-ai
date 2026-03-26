@@ -1,0 +1,12 @@
+{
+  "name": "interview-platform-infrastructure",
+  "main": "index.ts",
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5.0"
+  },
+  "dependencies": {
+    "@pulumi/azure-native": "^2.0",
+    "@pulumi/pulumi": "^3.0"
+  }
+}

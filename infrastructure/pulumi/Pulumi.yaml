@@ -1,0 +1,6 @@
+name: interview-platform
+runtime:
+  name: nodejs
+  options:
+    typescript: true
+description: Platform infrastructure for the interview chat application
